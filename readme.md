@@ -11,7 +11,7 @@ I run a Virtual Dedicated Server and Bare Metal hosting company called northdeck
 - **Infrastructure** — building, breaking, and rebuilding it
 - **Self-hosting** — tools, stacks, and my own hardware
 - **Networking & Cyber Security** — always learning, always poking around with BGP and ASNs.
-- - **New tech** — if it looks interesting, I'm probably already reading about it
+- **New tech** — if it looks interesting, I'm probably already reading about it
 
 I'm always open to collaborating with other developers, picking up hands-on experience, and sharpening my skills along the way.
 
