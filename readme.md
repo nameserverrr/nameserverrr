@@ -61,5 +61,4 @@ That means I follow the ongoing conversations around **developer verification, g
 
 For any enquiries, reach me at:
 
-[![Work Email](https://img.shields.io/badge/Work-callum%40nullcloud.co.uk-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:callum@nullcloud.co.uk)
 [![Enquiries Email](https://img.shields.io/badge/Enquiries-enq%40callumcollins.com-0A66C2?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:enq@callumcollins.com)
