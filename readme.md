@@ -50,6 +50,7 @@ I'm always open to collaborating with other developers, picking up hands-on expe
 I care about making app distribution platforms fairer and more open for developers.
 
 That means I follow the ongoing conversations around **developer verification, government ID requirements, app store policies, and platform control** — and I support the **[Coalition for App Fairness (CAF)](https://appfairness.org/)** in its work toward a more competitive, developer-friendly ecosystem.
+
 [![Coalition for App Fairness](https://img.shields.io/badge/Coalition%20for%20App%20Fairness-Supporter-1E90FF?style=for-the-badge)](https://appfairness.org/)
 
 ---
